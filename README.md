@@ -7,6 +7,7 @@ A polished, responsive personal task workspace built with React, TypeScript, Vit
 ## Features
 
 - At-a-glance dashboard with task counts, completion progress, and weekly activity chart
+- The dashboard labels its weekly chart as sample activity; task counts and progress reflect your saved tasks
 - Create and edit tasks with project, priority, and due-date fields; delete with confirmation
 - Mark tasks complete and see progress update immediately
 - Search by task title or project, and filter by status, priority, or project
