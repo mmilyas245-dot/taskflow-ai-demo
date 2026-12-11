@@ -2,6 +2,8 @@
 
 A polished, responsive personal task workspace built with React, TypeScript, Vite, Tailwind CSS, Lucide, and Recharts. TaskFlow keeps task data in your browser, so the app works without an account, backend, paid API, or API key. The “AI” name is branding only; this demo does not claim to provide AI features.
 
+**Live demo:** [taskflow-ai-demo-six.vercel.app](https://taskflow-ai-demo-six.vercel.app)
+
 ## Features
 
 - At-a-glance dashboard with task counts, completion progress, and weekly activity chart
